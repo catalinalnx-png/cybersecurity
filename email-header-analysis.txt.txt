@@ -1,0 +1,56 @@
+4. EMAIL HEADER ANALYSIS
+
+Display Name:
+DBS/POSB.
+
+Sender Address:
+noreply@substackss.firebaseapp.com
+
+Subject:
+Account Notice: Digital Token Update Needed
+
+Date:
+12 February 2026
+
+Sender IP:
+209.85.222.71
+
+AUTHENTICATION RESULTS:
+
+SPF:
+PASS
+
+DKIM:
+PASS
+
+DMARC:
+PERMERROR
+
+Composite Authentication:
+PASS
+
+SECURITY FILTER RESULTS:
+
+Microsoft SCL:
+5
+
+Delivery Classification:
+JunkEmail
+
+ANALYST OBSERVATIONS:
+
+1. The display name impersonates DBS/POSB.
+2. The sender uses a firebaseapp.com subdomain,
+   not an official DBS domain.
+3. SPF and DKIM passed for the sending domain.
+4. DMARC returned PERMERROR.
+5. Microsoft assigned an SCL score of 5.
+6. The message was classified as Junk Email.
+
+PRELIMINARY ASSESSMENT:
+
+The message contains multiple suspicious
+indicators and requires further investigation.
+
+SPF and DKIM PASS do not prove that the
+sender represents DBS/POSB.

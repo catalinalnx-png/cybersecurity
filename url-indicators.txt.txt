@@ -1,0 +1,35 @@
+5. URL INDICATOR ANALYSIS
+
+Email Button:
+Update Your DBS Digital Token
+
+Extracted URL:
+hxxps://email[.]notify[.]thinkific[.]com/c/eJwczEFOxSAQANDTwE4Cw_CBBQs3vQd_gDKxUGOx0dsb__7llZSpQQZZk_FeB_QIUfZkg2kVY3zWECORaUionQNbAL32D8kJNDw0GAOgLUYFLWAJ6Hy1FNCRQD3Pxe1Xrc7zgxuTonPII_W1Pi9h3wVsArbyvNS1v2VafNdMdH7PVf-lgI1nqT-qr3H
+
+URL Domain:
+email.notify.thinkific.com
+
+URL Path:
+ /c/ (followed by a long encoded identifier)
+
+Security Observations:
+- The link does not use an official DBS domain.
+- The URL contains a long tracking or redirect-like path.
+- The final destination has not been verified.
+- The link was not opened.
+
+Preliminary Assessment:
+Suspicious URL - Further Investigation Required.
+
+OTHER URLS IDENTIFIED
+
+1. Unsubscribe link:
+bing.com
+
+2. Email logo image:
+www.dbs.com.sg
+
+Analyst Observation:
+The email contains links to multiple domains.
+The logo image uses a DBS domain, but this
+does not establish that the email is legitimate.

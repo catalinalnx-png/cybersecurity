@@ -1,0 +1,27 @@
+2. URL ANALYSIS
+
+Tool Used:
+VirusTotal
+
+URL Analyzed:
+https://microsoft-verify.example.net/login
+
+Detection Results:
+0/93 security vendors flagged the URL.
+
+Displayed Vendor Verdicts:
+Clean
+
+Analyst Observation:
+No malicious detection was reported by the
+scanning engines at the time of analysis.
+
+Important Note:
+The URL uses example.net, a reserved domain
+for documentation and examples. This is a
+simulated training investigation, not a
+verified real-world phishing URL.
+
+Conclusion:
+The result does not prove that a URL is safe.
+Further investigation is required.

@@ -1,0 +1,41 @@
+7. FINAL ASSESSMENT
+
+Investigation Subject:
+DBS/POSB Digital Token Update Email
+
+Email Classification:
+Suspicious - Likely Phishing
+
+Key Findings:
+- The sender impersonates DBS/POSB.
+- The sender address uses firebaseapp.com,
+  not an official DBS domain.
+- SPF and DKIM passed for the sending domain.
+- DMARC returned PERMERROR.
+- Microsoft classified the message as Junk Email.
+- The main button links to email.notify.thinkific.com.
+- VirusTotal reported 2/92 malicious detections.
+- The final destination of the main URL
+  has not been verified.
+
+Risk Indicators:
+- Brand impersonation.
+- Suspicious sender domain.
+- Unverified redirect destination.
+- Request to update a banking authentication token.
+
+Limitations:
+- The main URL was not opened.
+- The final redirect destination remains unknown.
+- URLScan historical search was unavailable
+  due to its 365-day search limitation.
+
+Final Analyst Conclusion:
+The email contains multiple indicators consistent
+with a phishing attempt targeting DBS/POSB customers.
+
+The available evidence supports classifying
+the email as suspicious and likely phishing.
+
+Further investigation would be required
+to confirm the final destination and malicious activity.

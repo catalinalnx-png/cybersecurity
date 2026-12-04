@@ -1,0 +1,23 @@
+PHISHING EMAIL INVESTIGATION
+----------------------------
+
+1. SENDER ANALYSIS
+
+Display Name:
+Microsoft Security
+
+Sender Email:
+security@microsoft-account-alert.example.net
+
+Official Domain:
+microsoft.com
+
+Finding:
+The sender uses a domain different from
+the official Microsoft domain.
+
+Potential Threat:
+Brand Impersonation
+
+Status:
+Suspicious - Requires Further Investigation

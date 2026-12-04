@@ -1,0 +1,26 @@
+3. URL STRUCTURE ANALYSIS
+
+Full URL:
+https://microsoft-verify.example.net/login
+
+Protocol:
+HTTPS
+
+Subdomain:
+microsoft-verify
+
+Registered Domain:
+example.net
+
+Path:
+/login
+
+Observation:
+The URL contains the word "microsoft",
+but the registered domain is example.net.
+
+Potential Indicator:
+Possible Brand Impersonation
+
+Note:
+This is a simulated training URL.
